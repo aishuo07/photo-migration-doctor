@@ -1,0 +1,14 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+dist/
+dist-electron/
+
+# Testing / Mock takeout folders
+test-takeout/
+*-repaired/
+
+# Logs and system files
+*.log
+.DS_Store
