@@ -3,12 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "description": "Safe migration assistant for Google Photos and iCloud exports",
-  "main": "electron/main.js",
+  "main": "dist-electron/main.js",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "dev:electron": "vite build && electron .",
     "build": "vite build",
+    "package": "vite build && electron-builder",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -22,9 +23,27 @@
     "@tailwindcss/vite": "^4.1.11",
     "@vitejs/plugin-react": "^4.5.2",
     "electron": "^35.2.1",
+    "electron-builder": "^24.13.3",
     "tailwindcss": "^4.1.11",
     "vite": "^6.3.5",
     "vite-plugin-electron": "^1.1.0",
     "vite-plugin-electron-renderer": "^0.14.6"
+  },
+  "build": {
+    "appId": "com.photomigrationdoctor.app",
+    "productName": "Photo Migration Doctor",
+    "mac": {
+      "target": "dmg",
+      "category": "public.app-category.utilities"
+    },
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "package.json"
+    ],
+    "asar": true
   }
 }
