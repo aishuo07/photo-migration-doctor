@@ -133,7 +133,7 @@ export default function DropZone({ onFolderSelected }) {
             {isDragOver ? 'Drop to scan' : 'Drop your Photos here'}
           </h2>
           <p className="text-caption text-center mb-5" style={{ color: 'var(--color-text-secondary)', maxWidth: 360 }}>
-            Drag your unzipped Google Takeout folder, or **Google Takeout `.zip` files** directly into this window.
+            Drag your unzipped Google Takeout folder, or <strong>Google Takeout <code>.zip</code> files</strong> directly into this window.
           </p>
 
           {/* Browse button */}

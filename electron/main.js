@@ -46,7 +46,6 @@ function createWindow() {
   // Load from Vite dev server or built files
   if (process.env.VITE_DEV_SERVER_URL) {
     mainWindow.loadURL(process.env.VITE_DEV_SERVER_URL);
-    mainWindow.webContents.openDevTools(); // Open DevTools to debug drag and drop
   } else {
     mainWindow.loadFile(path.join(__dirname, '../dist/index.html'));
   }

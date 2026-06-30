@@ -3,6 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "description": "Safe migration assistant for Google Photos and iCloud exports",
+  "author": "Photo Migration Doctor",
+  "license": "UNLICENSED",
   "main": "dist-electron/main.js",
   "type": "module",
   "scripts": {
